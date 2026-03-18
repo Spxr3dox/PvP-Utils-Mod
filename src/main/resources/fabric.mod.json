@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pvpmod",
+  "version": "${version}",
+  "name": "PvP Mod",
+  "description": "AutoSprint, WTap, ShiftTap — client-side PvP utilities.",
+  "authors": ["Spaxer"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pvpmod.PvpMod"
+    ]
+  },
+  "mixins": [
+    "pvpmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "fabric-api":   "*",
+    "minecraft":    "~1.21.4"
+  }
+}

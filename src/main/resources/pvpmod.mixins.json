@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.pvpmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "KeyboardInputMixin",
+    "InteractionManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
